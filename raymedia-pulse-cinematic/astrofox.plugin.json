@@ -1,0 +1,208 @@
+{
+  "api": 1,
+  "name": "@raymedia/pulse-cinematic",
+  "version": "0.2.0",
+  "label": "Raymedia Pulse Cinematic",
+  "description": "Audio-reactive twin-crest visualizer with a luminous white rim, layered chromatic ribbons, a dark optional center and fine sparks.",
+  "author": "Raymedia",
+  "type": "display",
+  "runtime": "worker",
+  "entry": "./index.js",
+  "audio": {
+    "fft": {
+      "bins": 256,
+      "minFrequency": 20,
+      "maxFrequency": 6500,
+      "smoothing": 0.72,
+      "minDecibels": -85,
+      "maxDecibels": -12
+    }
+  },
+  "defaultProperties": {
+    "width": 960,
+    "height": 960,
+    "radius": 0.52,
+    "amplitude": 1.04,
+    "sensitivity": 1.55,
+    "bassPulse": 0.38,
+    "thickness": 8,
+    "glow": 0.78,
+    "layerSpread": 0.84,
+    "particles": 0.46,
+    "particleCount": 110,
+    "motion": 0.65,
+    "mirror": true,
+    "colorCore": "#FFFFFF",
+    "colorMid": "#19D8FF",
+    "colorOuter": "#FF426B",
+    "colorRibbon": "#9264FF",
+    "disc": true,
+    "discColor": "#101014",
+    "discOpacity": 1,
+    "crestWidth": 0.55,
+    "sparkSize": 1.1,
+    "rimMotion": 0.2
+  },
+  "controls": {
+    "width": {
+      "label": "Width",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "height": {
+      "label": "Height",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "radius": {
+      "label": "Ring radius",
+      "type": "number",
+      "min": 0.15,
+      "max": 0.65,
+      "step": 0.01,
+      "withRange": true
+    },
+    "amplitude": {
+      "label": "Spectrum amplitude",
+      "type": "number",
+      "min": 0,
+      "max": 1.3,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "sensitivity": {
+      "label": "Audio sensitivity",
+      "type": "number",
+      "min": 0.1,
+      "max": 3,
+      "step": 0.01,
+      "withRange": true
+    },
+    "bassPulse": {
+      "label": "Bass pulse",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "thickness": {
+      "label": "Line thickness",
+      "type": "number",
+      "min": 1,
+      "max": 14,
+      "step": 0.5,
+      "withRange": true
+    },
+    "glow": {
+      "label": "Glow",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "layerSpread": {
+      "label": "Layer separation",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "particles": {
+      "label": "Particle intensity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "particleCount": {
+      "label": "Particle count",
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "step": 1,
+      "withRange": true
+    },
+    "motion": {
+      "label": "Motion speed",
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "withRange": true
+    },
+    "mirror": {
+      "label": "Mirror spectrum",
+      "type": "toggle"
+    },
+    "colorCore": {
+      "label": "Core color",
+      "type": "color"
+    },
+    "colorMid": {
+      "label": "Inner ribbon color",
+      "type": "color"
+    },
+    "colorOuter": {
+      "label": "Outer ribbon color",
+      "type": "color"
+    },
+    "colorRibbon": {
+      "label": "Third ribbon color",
+      "type": "color"
+    },
+    "disc": {
+      "label": "Dark center",
+      "type": "toggle"
+    },
+    "discColor": {
+      "label": "Center color",
+      "type": "color"
+    },
+    "discOpacity": {
+      "label": "Center opacity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "crestWidth": {
+      "label": "Crest width",
+      "type": "number",
+      "min": 0.2,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "sparkSize": {
+      "label": "Spark size",
+      "type": "number",
+      "min": 0.2,
+      "max": 2,
+      "step": 0.05,
+      "withRange": true
+    },
+    "rimMotion": {
+      "label": "White rim deformation",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    }
+  }
+}
