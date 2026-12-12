@@ -1,0 +1,267 @@
+{
+  "api": 1,
+  "name": "@raymedia/pulse-360",
+  "version": "0.3.0",
+  "label": "Raymedia Pulse 360",
+  "description": "Full-circle roaming audio peaks, luminous layered ribbons and a customizable image-filled center.",
+  "author": "Raymedia",
+  "type": "display",
+  "runtime": "worker",
+  "entry": "./index.js",
+  "audio": {
+    "fft": {
+      "bins": 512,
+      "minFrequency": 20,
+      "maxFrequency": 6500,
+      "smoothing": 0.52,
+      "minDecibels": -85,
+      "maxDecibels": -12
+    }
+  },
+  "defaultProperties": {
+    "width": 960,
+    "height": 960,
+    "radius": 0.49,
+    "amplitude": 1.55,
+    "sensitivity": 1.45,
+    "bassPulse": 0.85,
+    "chaos": 0.8,
+    "bassTravel": 1.1,
+    "peakSpread": 0.53,
+    "crownMode": false,
+    "rimMotion": 0.035,
+    "thickness": 7,
+    "glow": 0.78,
+    "layerSpread": 0.84,
+    "particles": 0.42,
+    "particleCount": 100,
+    "sparkSize": 1.05,
+    "motion": 0.65,
+    "colorCore": "#FFFFFF",
+    "colorMid": "#19D8FF",
+    "colorRibbon": "#9264FF",
+    "colorOuter": "#FF426B",
+    "disc": true,
+    "discColor": "#101014",
+    "discOpacity": 1,
+    "imageData": "",
+    "imageZoom": 1,
+    "imageX": 0,
+    "imageY": 0,
+    "imageOpacity": 1
+  },
+  "controls": {
+    "width": {
+      "label": "Width",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "height": {
+      "label": "Height",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "radius": {
+      "label": "Ring radius",
+      "type": "number",
+      "min": 0.15,
+      "max": 0.65,
+      "step": 0.01,
+      "withRange": true
+    },
+    "amplitude": {
+      "label": "Spectrum amplitude",
+      "type": "number",
+      "min": 0,
+      "max": 2.2,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "sensitivity": {
+      "label": "Audio sensitivity",
+      "type": "number",
+      "min": 0.1,
+      "max": 3,
+      "step": 0.01,
+      "withRange": true
+    },
+    "bassPulse": {
+      "label": "Bass impact",
+      "type": "number",
+      "min": 0,
+      "max": 1.5,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "chaos": {
+      "label": "Full ring variation",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "bassTravel": {
+      "label": "Bass travel speed",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 0.01,
+      "withRange": true
+    },
+    "peakSpread": {
+      "label": "Peak width",
+      "type": "number",
+      "min": 0.15,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "crownMode": {
+      "label": "Crown mode (top peaks)",
+      "type": "toggle"
+    },
+    "rimMotion": {
+      "label": "White rim deformation",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "thickness": {
+      "label": "Line thickness",
+      "type": "number",
+      "min": 1,
+      "max": 14,
+      "step": 0.5,
+      "withRange": true
+    },
+    "glow": {
+      "label": "Glow",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "layerSpread": {
+      "label": "Layer separation",
+      "type": "number",
+      "min": 0,
+      "max": 1.5,
+      "step": 0.01,
+      "withRange": true
+    },
+    "particles": {
+      "label": "Particle intensity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "particleCount": {
+      "label": "Particle count",
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "step": 1,
+      "withRange": true
+    },
+    "sparkSize": {
+      "label": "Spark size",
+      "type": "number",
+      "min": 0.2,
+      "max": 2,
+      "step": 0.05,
+      "withRange": true
+    },
+    "motion": {
+      "label": "Motion speed",
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "withRange": true
+    },
+    "colorCore": {
+      "label": "White rim color",
+      "type": "color"
+    },
+    "colorMid": {
+      "label": "Inner ribbon color",
+      "type": "color"
+    },
+    "colorRibbon": {
+      "label": "Middle ribbon color",
+      "type": "color"
+    },
+    "colorOuter": {
+      "label": "Outer ribbon color",
+      "type": "color"
+    },
+    "disc": {
+      "label": "Center background",
+      "type": "toggle"
+    },
+    "discColor": {
+      "label": "Center color",
+      "type": "color"
+    },
+    "discOpacity": {
+      "label": "Center opacity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "imageData": {
+      "label": "Center image (paste image data)",
+      "type": "text"
+    },
+    "imageZoom": {
+      "label": "Image zoom",
+      "type": "number",
+      "min": 1,
+      "max": 3,
+      "step": 0.01,
+      "withRange": true
+    },
+    "imageX": {
+      "label": "Image offset X",
+      "type": "number",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "imageY": {
+      "label": "Image offset Y",
+      "type": "number",
+      "min": -1,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "imageOpacity": {
+      "label": "Image opacity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    }
+  }
+}
