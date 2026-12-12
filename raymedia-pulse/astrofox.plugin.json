@@ -1,0 +1,157 @@
+{
+  "api": 1,
+  "name": "@raymedia/pulse",
+  "version": "0.1.0",
+  "label": "Raymedia Pulse",
+  "description": "Layered audio-reactive circular spectrum with cinematic glow and particles.",
+  "author": "Raymedia",
+  "type": "display",
+  "runtime": "worker",
+  "entry": "./index.js",
+  "audio": {
+    "fft": {
+      "bins": 256,
+      "minFrequency": 20,
+      "maxFrequency": 6500,
+      "smoothing": 0.72,
+      "minDecibels": -85,
+      "maxDecibels": -12
+    }
+  },
+  "defaultProperties": {
+    "width": 960,
+    "height": 960,
+    "radius": 0.48,
+    "amplitude": 0.68,
+    "sensitivity": 1.45,
+    "bassPulse": 0.32,
+    "thickness": 5,
+    "glow": 0.65,
+    "layerSpread": 0.55,
+    "particles": 0.35,
+    "particleCount": 90,
+    "motion": 0.45,
+    "mirror": true,
+    "colorCore": "#FFF3E3",
+    "colorMid": "#E9AA68",
+    "colorOuter": "#A6553D"
+  },
+  "controls": {
+    "width": {
+      "label": "Width",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "height": {
+      "label": "Height",
+      "type": "number",
+      "min": 128,
+      "max": 2048,
+      "step": 16,
+      "withRange": true
+    },
+    "radius": {
+      "label": "Ring radius",
+      "type": "number",
+      "min": 0.15,
+      "max": 0.65,
+      "step": 0.01,
+      "withRange": true
+    },
+    "amplitude": {
+      "label": "Spectrum amplitude",
+      "type": "number",
+      "min": 0,
+      "max": 1.3,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "sensitivity": {
+      "label": "Audio sensitivity",
+      "type": "number",
+      "min": 0.1,
+      "max": 3,
+      "step": 0.01,
+      "withRange": true
+    },
+    "bassPulse": {
+      "label": "Bass pulse",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "thickness": {
+      "label": "Line thickness",
+      "type": "number",
+      "min": 1,
+      "max": 14,
+      "step": 0.5,
+      "withRange": true
+    },
+    "glow": {
+      "label": "Glow",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "layerSpread": {
+      "label": "Layer separation",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true
+    },
+    "particles": {
+      "label": "Particle intensity",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "withRange": true,
+      "withReactor": true
+    },
+    "particleCount": {
+      "label": "Particle count",
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "step": 1,
+      "withRange": true
+    },
+    "motion": {
+      "label": "Motion speed",
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "withRange": true
+    },
+    "mirror": {
+      "label": "Mirror spectrum",
+      "type": "toggle"
+    },
+    "colorCore": {
+      "label": "Core color",
+      "type": "color"
+    },
+    "colorMid": {
+      "label": "Middle color",
+      "type": "color"
+    },
+    "colorOuter": {
+      "label": "Outer color",
+      "type": "color"
+    }
+  }
+}
